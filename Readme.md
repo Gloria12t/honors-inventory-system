@@ -1,10 +1,10 @@
-# Honors Inventory Management System
+# [Honors Inventory Management System]((https://honors-inventory-system-1.onrender.com))
 
 A full-stack inventory management system built for the USF Judy Genshaft Honors College IT Team coding challenge
 
 ## live Deployment
 
-**Live URL:** 
+**Live URL:**  [https://honors-inventory-system-1.onrender.com](https://honors-inventory-system-1.onrender.com)
 
 The application is deployed on Render with:
 - Backend API: Serves both API endpoints and frontend
