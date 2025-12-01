@@ -22,7 +22,7 @@ This system allows the Honors IT Team to:
 - View equipment distribution through interactive charts
 - Filter and search equipment by location and type
 
-## 📝 Notes
+## Notes
 
 - Equipment types and models can be entered as free text
 - Location names should follow format: "HON XXXX" for consistency
@@ -43,7 +43,7 @@ This system allows the Honors IT Team to:
 - TypeScript
 - PostgreSQL (database)
 
-## 📋 Prerequisites
+## Prerequisites
 
 Before running this project, ensure you have the following installed:
 
@@ -190,17 +190,6 @@ npm run dev
 
 ### Health Check
 - `GET /api/health` - Check if server is running
-
----
-
-## 🎨 Features
-
-### Equipment Management
-- **Add Equipment**: Create new equipment with model name and type
-- **Edit Equipment**: Update equipment model and type
-- **Transfer Equipment**: Move equipment between locations with custom room names
-- **Delete Equipment**: Remove equipment from inventory
-- **Auto-Warehouse Assignment**: New equipment automatically goes to warehouse
 
 ## Testing
 ### Test Backend API
