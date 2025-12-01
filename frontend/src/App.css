@@ -29,6 +29,24 @@ html, body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  color-scheme: light; /* Force light mode */
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f9fafb;
+  color: var(--soft-black);
+  color-scheme: light; /* Force light mode */
+}
+
+/*
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
@@ -39,12 +57,12 @@ body {
   background-color: #f9fafb;
   color: var(--soft-black);
 }
+*/
 
 .app {
   min-height: 100vh;
 }
 
-/* Header */
 /* Header */
 .header {
   background-color: var(--usf-green);
@@ -193,6 +211,13 @@ body {
   font-size: 0.95rem;
   flex: 1;
   min-width: 200px;
+  background-color: var(--white);
+  color: var(--soft-black);
+  color-scheme: light;
+}
+
+.search-input::placeholder {
+  color: var(--gray);
 }
 
 .filter-select {
@@ -200,11 +225,16 @@ body {
   border: 1px solid var(--silver);
   border-radius: 6px;
   font-size: 0.95rem;
-  background: var(--white);
+  background-color: var(--white);
+  color: var(--soft-black);  
   cursor: pointer;
   min-width: 150px;
+  color-scheme: light;
 }
-
+.filter-select option {
+  background-color: var(--white);
+  color: var(--soft-black);
+}
 .btn-add {
   padding: 0.75rem 1.5rem;
   background-color: var(--usf-green);
